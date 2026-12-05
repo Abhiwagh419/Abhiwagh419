@@ -21,11 +21,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="296.78320094884026" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="296.78320094884026" y="0" width="122.39126792914112" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="419.1744688779814" y="0" width="28.918020486627377" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="448.09248936460875" y="0" width="11.257192440527243" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.34968180513596" y="0" width="0.6503181948640137" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="309.36561413721194" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="309.36561413721194" y="0" width="112.78837724743855" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="422.15399138465045" y="0" width="26.872768249869008" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="449.02675963451946" y="0" width="10.373946517690188" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.40070615220964" y="0" width="0.5992938477903581" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>1.54 MB</div>
+                                <div>1.75 MB</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -48,7 +48,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>150 kB</div>
+                                <div>151 kB</div>
                             </small>
                         </div>
                         <div class="field language details">
