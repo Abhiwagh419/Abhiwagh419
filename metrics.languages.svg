@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="390.5700533247522" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="390.5700533247522" y="0" width="33.675143081411306" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="424.24519640616353" y="0" width="22.754872583609092" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="447.00006898977256" y="0" width="12.999931010227373" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="390.87539572713166" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="390.87539572713166" y="0" width="33.52704489638686" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="424.4024406235185" y="0" width="22.654800096256977" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="447.05724071977545" y="0" width="12.942759280224523" height="8" fill="#336790"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -36,7 +36,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>1.76 MB</div>
+                                <div>1.77 MB</div>
                             </small>
                         </div>
                         <div class="field language details">
