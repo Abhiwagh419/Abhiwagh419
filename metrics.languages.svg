@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="390.87539572713166" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="390.87539572713166" y="0" width="33.52704489638686" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="424.4024406235185" y="0" width="22.654800096256977" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="447.05724071977545" y="0" width="12.942759280224523" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="390.76049136096134" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="390.76049136096134" y="0" width="33.582776193280445" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="424.3432675542418" y="0" width="22.692458690807477" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="447.03572624504926" y="0" width="12.964273754950751" height="8" fill="#336790"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
