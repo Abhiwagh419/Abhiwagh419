@@ -17,12 +17,6 @@ A no-code platform for creating personal tribute pages.
 - Visual editor, reusable templates and content blocks
 - TypeScript, React, Hono, Cloudflare D1
 
-### [Chinuuu](https://github.com/Abhiwagh419/Chinuuu)
-A local-first personal AI assistant for Windows.
-- Local LLM integration and persistent memory
-- Tool execution, document retrieval and desktop automation
-- Python, Ollama, SQLite
-
 ### [FakeDetect](https://github.com/Abhiwagh419/FakeDetect)
 AI-generated image detection and digital forensics.
 - ResNet18 image classification
