@@ -1,10 +1,23 @@
 # Abhishek Wagh
 
-Computer Engineering student in Mumbai. I build full-stack web applications, and the part I enjoy most is the backend: APIs, databases, authentication and getting the thing deployed so real people can use it.
+Computer Engineering student in Mumbai, focused on building full-stack web applications. I enjoy backend engineering—designing APIs, working with databases, implementing authentication, and deploying applications that people can use.
 
-I'm in the final year of my diploma at Government Polytechnic Mumbai and I'm looking for a **software development internship in 2027**.
+I'm in the final year of my Diploma in Computer Engineering at Government Polytechnic Mumbai. I am currently working as a **Full Stack Developer Intern at [Infinity Automation Systems Pvt. Ltd.](https://www.infinityautomations.com/)**.
 
-<!-- When the portfolio is live, add: **Portfolio:** https://your-portfolio-address -->
+---
+
+## Experience
+
+### Full Stack Developer Intern — [Infinity Automation Systems Pvt. Ltd.](https://www.infinityautomations.com/)
+**9 December 2026 – 9 June 2027** · **6 months** · **Hybrid**
+
+Infinity Automation Systems is a Pune-based industrial automation and engineering company established in 2006. Its work includes industrial automation solutions such as turnkey assembly automation, leak-testing systems, plastic-welding machines, machine vision, and rubber-mixing automation.
+
+- **Role:** Full Stack Developer Intern
+- **Work arrangement:** Hybrid (remote and on-site)
+- **Company website:** [infinityautomations.com](https://www.infinityautomations.com/)
+- **Company profile:** [About Infinity Automation Systems](https://www.infinityautomations.com/company-profile.html)
+
 
 ---
 
@@ -69,7 +82,8 @@ I'm in the final year of my diploma at Government Polytechnic Mumbai and I'm loo
 
 ## Education
 
-**Diploma in Computer Engineering**, Government Polytechnic Mumbai (Bandra), 2024 to 2027
+**Diploma in Computer Engineering**, Government Polytechnic Mumbai (Bandra), 2024–2027
+
 Semester 4: 91.33%
 
 ---
