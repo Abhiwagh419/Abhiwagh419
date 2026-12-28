@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="402.70268865563867" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="402.70268865563867" y="0" width="29.679981825817897" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="432.38267048145656" y="0" width="16.323064529244256" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="448.7057350107008" y="0" width="11.294264989299196" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="398.7391731020062" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="398.7391731020062" y="0" width="30.88717003788741" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="429.62634313989355" y="0" width="19.216173578186787" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="448.84251671808033" y="0" width="11.15748328191963" height="8" fill="#336790"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -47,7 +47,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>84.6 kB</div>
+                                <div>100 kB</div>
                             </small>
                         </div>
                     </section>
@@ -60,7 +60,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>153 kB</div>
+                                <div>162 kB</div>
                             </small>
                         </div>
                         <div class="field language details">
